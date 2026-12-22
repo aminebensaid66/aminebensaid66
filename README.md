@@ -13,7 +13,7 @@ and the software that makes robots and connected devices work — from firmware 
 <a href="https://www.linkedin.com/in/amine-bensaid/"><img src="https://img.shields.io/badge/LinkedIn-6D5DFB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mohamedamine.bensaid@insat.ucar.tn"><img src="https://img.shields.io/badge/Email-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<img src="./assets/stats.svg" width="100%" alt="9k+ PyPI downloads for ROS 2 Inspector · 1st NXP Cup Tunisia · 5th in the Eurobot 2026 finals · 250+ automated tests on a live client platform" />
+<img src="./assets/stats.svg" width="100%" alt="9k+ PyPI downloads for ROS 2 Inspector · 1st NXP Cup Tunisia · 5th worldwide at Eurobot 2026 · 250+ automated tests on a live client platform" />
 
 </div>
 
@@ -190,7 +190,7 @@ Describe a linear program in **English or French** and get an optimal plan with 
 
 <img src="./assets/h-robotics.svg" width="100%" alt="03 — Robotics and embedded" />
 
-<a href="https://github.com/Eurobot-2026-Aerobotix"><img src="./assets/eurobot-2026.svg" width="100%" alt="Eurobot 2026 robot following a planned path around obstacles: 1st in Tunisia, 2nd worldwide in the accumulation phase, 5th overall in the finals" /></a>
+<a href="https://github.com/Eurobot-2026-Aerobotix"><img src="./assets/eurobot-2026.svg" width="100%" alt="Eurobot 2026 robot following a planned path around obstacles: 1st in Tunisia, 2nd worldwide in the accumulation phase, 5th worldwide" /></a>
 
 ### Eurobot 2026 — ROS 2 robot stack
 

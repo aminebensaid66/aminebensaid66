@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="9k+ PyPI downloads; 1st NXP Cup Tunisia; 5th Eurobot 2026 finals; 250+ automated tests on a live client platform">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="9k+ PyPI downloads; 1st NXP Cup Tunisia; 5th worldwide at Eurobot 2026; 250+ automated tests on a live client platform">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop stop-color="#17122B"/><stop offset="0.55" stop-color="#22154A"/><stop offset="1" stop-color="#0F2A36"/>
@@ -29,8 +29,8 @@
 <rect x="608" y="18" width="278" height="92" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#A78BFA" stroke-opacity="0.35"/>
 <rect x="608" y="18" width="5" height="92" rx="2.5" fill="#A78BFA"/>
 <text x="636" y="76" fill="#A78BFA" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="800">5th</text>
-<text x="718" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Eurobot 2026 finals</text>
-<text x="718" y="80" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5">1st in Tunisia</text>
+<text x="718" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">worldwide</text>
+<text x="718" y="80" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5">Eurobot 2026 · 1st in Tunisia</text>
 <rect x="902" y="18" width="278" height="92" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FBBF24" stroke-opacity="0.35"/>
 <rect x="902" y="18" width="5" height="92" rx="2.5" fill="#FBBF24"/>
 <text x="930" y="76" fill="#FBBF24" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="800">250+</text>
