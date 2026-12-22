@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="9k+ PyPI downloads; 1st NXP Cup Tunisia; 5th Eurobot 2026 finals; 250+ automated tests on a live client platform">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#17122B"/><stop offset="0.55" stop-color="#22154A"/><stop offset="1" stop-color="#0F2A36"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#FF7A72"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#2DD4BF"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<rect width="1200" height="128" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="128" rx="18" fill="url(#grid)"/>
+<rect x="20" y="18" width="278" height="92" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#2DD4BF" stroke-opacity="0.35"/>
+<rect x="20" y="18" width="5" height="92" rx="2.5" fill="#2DD4BF"/>
+<text x="48" y="76" fill="#2DD4BF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="800">9k+</text>
+<text x="130" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">PyPI downloads</text>
+<text x="130" y="80" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5">ROS 2 Inspector</text>
+<rect x="314" y="18" width="278" height="92" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FF7A72" stroke-opacity="0.35"/>
+<rect x="314" y="18" width="5" height="92" rx="2.5" fill="#FF7A72"/>
+<text x="342" y="76" fill="#FF7A72" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="800">1st</text>
+<text x="424" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">NXP Cup Tunisia</text>
+<text x="424" y="80" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5">International finalist 2025</text>
+<rect x="608" y="18" width="278" height="92" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#A78BFA" stroke-opacity="0.35"/>
+<rect x="608" y="18" width="5" height="92" rx="2.5" fill="#A78BFA"/>
+<text x="636" y="76" fill="#A78BFA" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="800">5th</text>
+<text x="718" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Eurobot 2026 finals</text>
+<text x="718" y="80" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5">1st in Tunisia</text>
+<rect x="902" y="18" width="278" height="92" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FBBF24" stroke-opacity="0.35"/>
+<rect x="902" y="18" width="5" height="92" rx="2.5" fill="#FBBF24"/>
+<text x="930" y="76" fill="#FBBF24" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="800">250+</text>
+<text x="1036" y="58" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">automated tests</text>
+<text x="1036" y="80" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5">on a live client platform</text>
+<rect x="0.5" y="0.5" width="1199" height="127" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>

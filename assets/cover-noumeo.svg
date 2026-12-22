@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Pharmacy robot storage lanes with a moving gantry, driven from a PC application">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#17122B"/><stop offset="0.55" stop-color="#22154A"/><stop offset="1" stop-color="#0F2A36"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#FF7A72"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#2DD4BF"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<rect width="600" height="250" rx="18" fill="url(#bg)"/>
+<rect width="600" height="250" rx="18" fill="url(#grid)"/>
+<rect x="190" y="48" width="352" height="166" rx="8" fill="none" stroke="#A9A4BC" stroke-opacity="0.35"/>
+<rect x="194" y="80" width="344" height="2" fill="#A9A4BC" fill-opacity="0.35"/>
+<rect x="204" y="62" width="32" height="18" rx="3" fill="#A78BFA" fill-opacity="0.7"/>
+<rect x="246" y="62" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<rect x="288" y="62" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<rect x="330" y="62" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<rect x="414" y="62" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<rect x="456" y="62" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<rect x="498" y="62" width="32" height="18" rx="3" fill="#FBBF24" fill-opacity="0.7"/>
+<rect x="194" y="110" width="344" height="2" fill="#A9A4BC" fill-opacity="0.35"/>
+<rect x="204" y="92" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<rect x="288" y="92" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<rect x="330" y="92" width="32" height="18" rx="3" fill="#FBBF24" fill-opacity="0.7"/>
+<rect x="372" y="92" width="32" height="18" rx="3" fill="#A78BFA" fill-opacity="0.7"/>
+<rect x="414" y="92" width="32" height="18" rx="3" fill="#A78BFA" fill-opacity="0.7"/>
+<rect x="456" y="92" width="32" height="18" rx="3" fill="#A78BFA" fill-opacity="0.7"/>
+<rect x="498" y="92" width="32" height="18" rx="3" fill="#FF7A72" fill-opacity="0.7"/>
+<rect x="194" y="140" width="344" height="2" fill="#A9A4BC" fill-opacity="0.35"/>
+<rect x="204" y="122" width="32" height="18" rx="3" fill="#A78BFA" fill-opacity="0.7"/>
+<rect x="246" y="122" width="32" height="18" rx="3" fill="#A78BFA" fill-opacity="0.7"/>
+<rect x="288" y="122" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<rect x="330" y="122" width="32" height="18" rx="3" fill="#A78BFA" fill-opacity="0.7"/>
+<rect x="372" y="122" width="32" height="18" rx="3" fill="#FBBF24" fill-opacity="0.7"/>
+<rect x="456" y="122" width="32" height="18" rx="3" fill="#FBBF24" fill-opacity="0.7"/>
+<rect x="498" y="122" width="32" height="18" rx="3" fill="#A78BFA" fill-opacity="0.7"/>
+<rect x="194" y="170" width="344" height="2" fill="#A9A4BC" fill-opacity="0.35"/>
+<rect x="288" y="152" width="32" height="18" rx="3" fill="#FF7A72" fill-opacity="0.7"/>
+<rect x="330" y="152" width="32" height="18" rx="3" fill="#FF7A72" fill-opacity="0.7"/>
+<rect x="414" y="152" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<rect x="456" y="152" width="32" height="18" rx="3" fill="#FBBF24" fill-opacity="0.7"/>
+<rect x="498" y="152" width="32" height="18" rx="3" fill="#FF7A72" fill-opacity="0.7"/>
+<rect x="194" y="200" width="344" height="2" fill="#A9A4BC" fill-opacity="0.35"/>
+<rect x="204" y="182" width="32" height="18" rx="3" fill="#FBBF24" fill-opacity="0.7"/>
+<rect x="246" y="182" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<rect x="330" y="182" width="32" height="18" rx="3" fill="#FF7A72" fill-opacity="0.7"/>
+<rect x="372" y="182" width="32" height="18" rx="3" fill="#FF7A72" fill-opacity="0.7"/>
+<rect x="414" y="182" width="32" height="18" rx="3" fill="#FBBF24" fill-opacity="0.7"/>
+<rect x="456" y="182" width="32" height="18" rx="3" fill="#2DD4BF" fill-opacity="0.7"/>
+<g>
+<rect x="190" y="34" width="352" height="6" rx="3" fill="#DDD6FE" fill-opacity="0.5"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;210 0;210 0;90 0;90 0;0 0" keyTimes="0;0.3;0.45;0.7;0.85;1" dur="6s" repeatCount="indefinite"/>
+<rect x="220" y="30" width="16" height="180" rx="4" fill="#FFFFFF" fill-opacity="0.18" stroke="#DDD6FE" stroke-opacity="0.6"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 20;0 80;0 80;0 50;0 50;0 20" keyTimes="0;0.3;0.45;0.7;0.85;1" dur="6s" repeatCount="indefinite"/>
+<rect x="214" y="52" width="28" height="16" rx="4" fill="#FF7A72" filter="url(#glow)"/></g>
+</g></g>
+<g transform="translate(22 78)">
+<rect width="130" height="90" rx="8" fill="#0B0A16" stroke="#A9A4BC" stroke-opacity="0.5"/>
+<text x="10" y="20" fill="#2DD4BF" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">STOCK</text>
+<rect x="10" y="30" width="80" height="6" rx="3" fill="#A9A4BC" fill-opacity="0.35"/>
+<rect x="10" y="42" width="100" height="6" rx="3" fill="#A9A4BC" fill-opacity="0.25"/>
+<rect x="10" y="54" width="64" height="6" rx="3" fill="#A9A4BC" fill-opacity="0.25"/>
+<rect x="10" y="68" width="50" height="12" rx="6" fill="#FF7A72" fill-opacity="0.8"/>
+<rect x="55" y="90" width="20" height="14" fill="#A9A4BC" fill-opacity="0.4"/><rect x="40" y="104" width="50" height="4" rx="2" fill="#A9A4BC" fill-opacity="0.4"/>
+</g>
+<path d="M152 125 H188" stroke="#2DD4BF" stroke-width="2" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" values="16;0" dur="0.8s" repeatCount="indefinite"/></path>
+<text x="170" y="118" text-anchor="middle" fill="#2DD4BF" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9">USB</text>
+<text x="364.0" y="238" text-anchor="middle" fill="#A9A4BC" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">master ⇄ Y axis ⇄ X axis · RS485 / Modbus RTU</text><rect x="18" y="16" width="148" height="26" rx="13" fill="#FF7A72" fill-opacity="0.14" stroke="#FF7A72" stroke-opacity="0.5"/><circle cx="31" cy="29" r="3.5" fill="#FF7A72"/><text x="40" y="33.5" fill="#FF7A72" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">CLIENT · ROBOT</text>
+<rect x="0.5" y="0.5" width="599" height="249" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>

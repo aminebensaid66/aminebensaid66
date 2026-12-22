@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Network of artisan hubs connected to a central training and production platform">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#17122B"/><stop offset="0.55" stop-color="#22154A"/><stop offset="1" stop-color="#0F2A36"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#FF7A72"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#2DD4BF"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<rect width="600" height="250" rx="18" fill="url(#bg)"/>
+<rect width="600" height="250" rx="18" fill="url(#grid)"/>
+<path d="M300 135 L150 80" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.6"/>
+<circle r="3.5" fill="#FBBF24"><animateMotion dur="2.6s" repeatCount="indefinite" path="M300 135 L150 80"/></circle>
+<path d="M300 135 L150 190" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.6"/>
+<circle r="3.5" fill="#FBBF24"><animateMotion dur="2.6s" repeatCount="indefinite" path="M300 135 L150 190"/></circle>
+<path d="M300 135 L450 80" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.6"/>
+<circle r="3.5" fill="#FBBF24"><animateMotion dur="2.6s" repeatCount="indefinite" path="M300 135 L450 80"/></circle>
+<path d="M300 135 L450 190" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.6"/>
+<circle r="3.5" fill="#FBBF24"><animateMotion dur="2.6s" repeatCount="indefinite" path="M300 135 L450 190"/></circle>
+<circle cx="150" cy="80" r="26" fill="#17122B" stroke="#2DD4BF" stroke-width="2"/>
+<text x="150" y="84" text-anchor="middle" fill="#2DD4BF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800">HUB</text>
+<circle cx="191" cy="96" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="115" cy="104" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="145" cy="40" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="150" cy="190" r="26" fill="#17122B" stroke="#2DD4BF" stroke-width="2"/>
+<text x="150" y="194" text-anchor="middle" fill="#2DD4BF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800">HUB</text>
+<circle cx="191" cy="206" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="115" cy="214" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="145" cy="150" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="450" cy="80" r="26" fill="#17122B" stroke="#2DD4BF" stroke-width="2"/>
+<text x="450" y="84" text-anchor="middle" fill="#2DD4BF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800">HUB</text>
+<circle cx="491" cy="96" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="415" cy="104" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="445" cy="40" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="450" cy="190" r="26" fill="#17122B" stroke="#2DD4BF" stroke-width="2"/>
+<text x="450" y="194" text-anchor="middle" fill="#2DD4BF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800">HUB</text>
+<circle cx="491" cy="206" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="415" cy="214" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="445" cy="150" r="7" fill="#A78BFA" fill-opacity="0.6"/>
+<circle cx="300" cy="135" r="38" fill="#22154A" stroke="#FF7A72" stroke-width="2.5" filter="url(#glow)"/>
+<path d="M291 121 L315 135 L291 149Z" fill="#FF7A72"/>
+<text x="300" y="197" text-anchor="middle" fill="#A9A4BC" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">training · matching · orders</text><rect x="18" y="16" width="122" height="26" rx="13" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.5"/><circle cx="31" cy="29" r="3.5" fill="#FBBF24"/><text x="40" y="33.5" fill="#FBBF24" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">LIVE · TEAM</text>
+<rect x="0.5" y="0.5" width="599" height="249" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>

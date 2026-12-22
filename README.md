@@ -1,57 +1,57 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Amine Bensaid — Software Engineer" />
+<img src="./assets/banner.svg" width="100%" alt="Amine Bensaid — software engineer: web platforms, robotics, embedded, developer tools" />
 
 <br />
 
 **I build web platforms that businesses run on every day,<br />
 and the software that makes robots and connected devices work — from firmware to dashboard.**
 
-<sub>Software engineer in Tunis · Embedded systems engineering student at INSAT · Available for freelance projects</sub>
+<sub>Based in Tunis · Embedded systems engineering student at INSAT · Available for freelance projects</sub>
 
 <br /><br />
 
 <a href="https://www.upwork.com/freelancers/~0135b1af0870598a4b"><img src="https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork" /></a>
 <a href="https://www.linkedin.com/in/amine-bensaid/"><img src="https://img.shields.io/badge/LinkedIn-6D5DFB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mohamedamine.bensaid@insat.ucar.tn"><img src="https://img.shields.io/badge/Email-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="./Amine%20Bensaid.pdf"><img src="https://img.shields.io/badge/Curriculum_Vitae-14B8A6?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Curriculum Vitae" /></a>
 
 <br /><br />
 
-<a href="https://pypi.org/project/ros2inspector/"><img src="https://static.pepy.tech/badge/ros2inspector" alt="ros2inspector total downloads" /></a>
-<a href="https://github.com/aminebensaid66/ros2_inspector"><img src="https://img.shields.io/github/stars/aminebensaid66/ros2_inspector?label=ROS%202%20Inspector%20stars&color=3B3548" alt="ROS 2 Inspector stars" /></a>
-
-🥇 **NXP Cup Tunisia — 1st place** &nbsp;·&nbsp; 🌍 **NXP Cup international finalist** &nbsp;·&nbsp; 🤖 **Eurobot 2026 — 1st in Tunisia, 5th overall in the finals**
+<img src="./assets/stats.svg" width="100%" alt="9k+ PyPI downloads for ROS 2 Inspector · 1st NXP Cup Tunisia · 5th in the Eurobot 2026 finals · 250+ automated tests on a live client platform" />
 
 </div>
 
-## Client work
+<br />
 
-<sup>These repositories are private. I'm happy to walk you through the code and the live product on a call.</sup>
+<img src="./assets/h-client.svg" width="100%" alt="01 — Client work" />
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🗓️ Discovery — Room Booking Platform
+<img src="./assets/cover-discovery.svg" width="100%" alt="Room booking calendar with a refused double booking and a PDF receipt" />
 
-<sup>CLIENT PROJECT · SOLE DEVELOPER · LIVE</sup>
+### Discovery — Room Booking Platform
+
+<sup>SOLE DEVELOPER · LIVE IN PRODUCTION</sup>
 
 Room rental for private tutoring: the administration plans rooms and sessions, records cash payments and issues PDF receipts; each teacher sees their sessions, balance and receipts from a phone.
 
 - Day / week / month planning with weekly series — **double bookings are refused by the database itself**
 - Payments settle the oldest sessions first, with a PDF receipt for each
-- **250+ automated tests** (Jest, Vitest, Playwright) mapped to the acceptance criteria
+- **250+ automated tests** mapped to the acceptance criteria
 - Tag-based releases with rollback, HTTPS, and **encrypted nightly backups with a restore drill in CI**
 
-`Next.js` `NestJS` `PostgreSQL` `Prisma` `Docker` `GitHub Actions`
+`Next.js` `NestJS` `PostgreSQL` `Prisma` `Docker` `Playwright` `GitHub Actions`
 
 </td>
 <td width="50%" valign="top">
 
-### 💊 Noumeo — Pharmacy Robot
+<img src="./assets/cover-noumeo.svg" width="100%" alt="Pharmacy robot storage lanes with a moving gantry, driven from a PC application" />
 
-<sup>CLIENT PROJECT · SOFTWARE ARCHITECT & FIRMWARE DEVELOPER</sup>
+### Noumeo — Pharmacy Robot
+
+<sup>SOFTWARE ARCHITECT & FIRMWARE DEVELOPER</sup>
 
 A robot that stores and dispenses medicine boxes, from the motor boards up to the pharmacist's PC.
 
@@ -59,57 +59,62 @@ A robot that stores and dispenses medicine boxes, from the motor boards up to th
 - **PC application:** stock by lane, first-to-expire-first-out, storing by barcode scan or camera OCR, a 3D view of the robot
 - A **virtual robot** so every feature can be tested safely without the hardware
 
-`C++` `Arduino Mega` `Modbus RTU` `Python` `Flask` `OpenCV` `GitHub Actions`
+`C++` `Arduino Mega` `Modbus RTU` `Python` `Flask` `OpenCV`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🕋 Pilgrimage Platform for a Travel Agency
+<img src="./assets/cover-robot.svg" width="100%" alt="Line-following robot on a curved track sending live data over BLE to a phone app" />
 
-<sup>CLIENT PROJECT · FULL-STACK DEVELOPER</sup>
+### Line-Following Robot & Control App
 
-A mobile app for pilgrims and their guides, a web space for the agency, and the API behind both.
+<sup>FIRMWARE + MOBILE APP</sup>
 
-`React Native` `Expo` `Next.js` `NestJS` `PostgreSQL` `Redis`
+An autonomous robot and the phone app that drives it and records its measurements.
 
-</td>
-<td width="50%" valign="top">
-
-### 📡 RTLS Validation Robot & App
-
-<sup>FOR A SEMICONDUCTOR COMPANY · FIRMWARE + MOBILE</sup>
-
-A line-following robot and a phone app used to validate a real-time location system on a test track.
-
-- **ESP32 firmware:** FreeRTOS tasks, PID line following on 8 IR sensors, encoder speed control, sharp-turn handling, runtime calibration
-- **Flutter app:** BLE control, live distance readings, automatic logging and Excel export
+- **ESP32 firmware:** FreeRTOS tasks, PID line following on 8 IR sensors, encoder speed control, sharp-turn handling and runtime calibration
+- **Flutter app:** BLE connection, speed and start/stop control, live distance readings, automatic logging and Excel export
 
 `ESP32` `FreeRTOS` `BLE` `PID` `Flutter` `Dart`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### 🧶 TRI-UP — Training & Production Platform
+<img src="./assets/cover-triup.svg" width="100%" alt="Network of artisan hubs connected to a central training and production platform" />
 
-<sup>PROJECT CO-LEAD · FULL-STACK DEVELOPER · SMALL TEAM</sup>
+### TRI-UP — Training & Production Platform
 
-E-learning, production matching and logistics for artisan associations. I worked on matching, concurrent order flows, secure media delivery, authentication, performance and automated testing.
+<sup>PROJECT CO-LEAD · FULL-STACK DEVELOPER</sup>
+
+E-learning, production matching and logistics for artisan associations, built in a small team.
+
+- Skill-aware **production matching** and concurrent order flows
+- Secure media delivery with **adaptive video streaming**
+- Four user roles, authentication, performance work and automated testing
 
 `Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
 
-### 🛒 Business Websites & Online Stores
+<table>
+<tr>
+<td width="50%" valign="middle">
 
-<sup>CLIENT PROJECTS · WORDPRESS & WOOCOMMERCE</sup>
+<img src="./assets/cover-websites.svg" width="100%" alt="A business website and an online store in a browser window" />
+
+</td>
+<td width="50%" valign="middle">
+
+### Business Websites & Online Stores
+
+<sup>WORDPRESS & WOOCOMMERCE</sup>
 
 - **MBA Menuiseries:** product catalogue, project portfolio and lead generation — a custom block theme with business content kept in its own plugin, so a redesign never loses data
-- **Parapharmacy storefront:** WooCommerce shop for the Tunisian market, with business rules in a dedicated plugin and a documented Docker workflow
+- **Parapharmacy storefront:** a WooCommerce shop for the Tunisian market, with business rules in a dedicated plugin and a documented Docker workflow
 
 `WordPress` `WooCommerce` `PHP` `Docker`
 
@@ -117,83 +122,83 @@ E-learning, production matching and logistics for artisan associations. I worked
 </tr>
 </table>
 
-## Open source
+<br />
+
+<img src="./assets/h-oss.svg" width="100%" alt="02 — Open source" />
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🪐 ROS 2 Inspector
+<a href="https://github.com/aminebensaid66/ros2_inspector"><img src="./assets/cover-inspector.svg" width="100%" alt="ROS 2 architecture graph of nodes and topics produced by static analysis" /></a>
 
-<sup>CREATOR & MAINTAINER · PYTHON · PYPI</sup>
+### [ROS 2 Inspector](https://github.com/aminebensaid66/ros2_inspector)
 
-Understand a ROS 2 workspace **without building or running it**. The CLI parses Python, C++, interface and launch files to discover packages, nodes, topics, services and actions, renders an evidence-backed architecture graph (Mermaid, DOT, interactive HTML) and enforces architecture policies in CI. Comes with a **[VS Code extension](https://github.com/aminebensaid66/ros2_inspector_vscode)** and a **[documentation site](https://ros2-inspector-theta.vercel.app/)**.
+<sup>CREATOR & MAINTAINER</sup> &nbsp; <a href="https://pypi.org/project/ros2inspector/"><img src="https://static.pepy.tech/badge/ros2inspector" alt="Total downloads" /></a>
+
+Understand a ROS 2 workspace **without building or running it**: it parses Python, C++, interface and launch files, draws an evidence-backed architecture graph and enforces architecture policies in CI. Also a **[VS Code extension](https://github.com/aminebensaid66/ros2_inspector_vscode)** and a **[docs site](https://ros2-inspector-theta.vercel.app/)**.
 
 ```bash
 pipx install ros2inspector
 ros2inspector graph comms --format mermaid
 ```
 
-`Python` `Tree-sitter` `NetworkX` `Typer` `TypeScript` `VS Code API`
-
-[**Repository ↗**](https://github.com/aminebensaid66/ros2_inspector) &nbsp; [Docs ↗](https://ros2-inspector-theta.vercel.app/) &nbsp; [PyPI ↗](https://pypi.org/project/ros2inspector/)
+`Python` `Tree-sitter` `NetworkX` `TypeScript` `VS Code API`
 
 </td>
 <td width="50%" valign="top">
 
-### 🎬 MotionDeck
+<a href="https://github.com/aminebensaid66/MotionDeck"><img src="./assets/cover-motiondeck.svg" width="100%" alt="An animated slide with a growing bar chart, exported to video" /></a>
 
-<sup>CREATOR · TYPESCRIPT · MCP</sup>
+### [MotionDeck](https://github.com/aminebensaid66/MotionDeck)
 
-An MCP server for Claude, Codex and any MCP client that turns a prompt into a **designed, animated slide deck**. The AI sends data; the server draws charts, stats, timelines and diagrams with six design presets, reports layout problems after every edit, and exports to offline HTML, PDF, MP4, WebM or GIF.
+<sup>CREATOR · MCP SERVER</sup>
+
+Lets Claude, Codex and any MCP client turn a prompt into a **designed, animated slide deck**. The AI sends data; the server draws charts, stats, timelines and diagrams with six design presets, reports layout problems after every edit, and exports to HTML, PDF, MP4, WebM or GIF.
 
 `TypeScript` `MCP SDK` `reveal.js` `Puppeteer` `ffmpeg` `Zod`
-
-[**Repository ↗**](https://github.com/aminebensaid66/MotionDeck)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🏰 Eurobot 2027 Explained
-
-<sup>CREATOR · VANILLA JS · FOR EVERY EUROBOT TEAM</sup>
-
-The Eurobot 2027 *Camelot* rules explained with animations and interactive point simulators, so teams can plan their strategy before building anything.
-
 <a href="https://eurobot-2027.vercel.app"><img src="https://raw.githubusercontent.com/aminebensaid66/EUROBOT-2027/main/docs/screenshots/home.png" width="100%" alt="Eurobot 2027 Explained home page" /></a>
 
-`JavaScript` `ES modules` `CSS` `GitHub Actions`
+### [Eurobot 2027 Explained](https://eurobot-2027.vercel.app)
 
-[**Live site ↗**](https://eurobot-2027.vercel.app) &nbsp; [Repository ↗](https://github.com/aminebensaid66/EUROBOT-2027)
+<sup>CREATOR · FOR EVERY EUROBOT TEAM</sup>
+
+The Eurobot 2027 *Camelot* rules explained with animations and interactive point simulators, so teams can plan their strategy before building anything. [Repository ↗](https://github.com/aminebensaid66/EUROBOT-2027)
+
+`JavaScript` `ES modules` `CSS`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 OR Solver
+<a href="https://github.com/aminebensaid66/Linear_Program_Project"><img src="./assets/cover-orsolver.svg" width="100%" alt="Feasible region of a linear program with the optimal point highlighted" /></a>
 
-<sup>AI + OPTIMIZATION · FULL-STACK</sup>
+### [OR Solver](https://github.com/aminebensaid66/Linear_Program_Project)
+
+<sup>AI + OPTIMIZATION</sup>
 
 Describe a linear program in **English or French** and get an optimal plan with a plain-language explanation. Gemini only translates intent into a validated model — a deterministic PuLP solver does the math.
 
-**Prompt** → **Gemini parser** → **NestJS API** → **FastAPI + PuLP** → **Explained result**
-
 `React` `NestJS` `FastAPI` `PuLP` `Gemini` `Docker`
-
-[**Repository ↗**](https://github.com/aminebensaid66/Linear_Program_Project)
 
 </td>
 </tr>
 </table>
 
-## Robotics & embedded
+<br />
 
-### 🦾 Eurobot 2026 — ROS 2 robot stack
+<img src="./assets/h-robotics.svg" width="100%" alt="03 — Robotics and embedded" />
 
-<sup>AEROBOTIX INSAT · ROS 2 & EMBEDDED DEVELOPER</sup>
+<a href="https://github.com/Eurobot-2026-Aerobotix"><img src="./assets/eurobot-2026.svg" width="100%" alt="Eurobot 2026 robot following a planned path around obstacles: 1st in Tunisia, 2nd worldwide in the accumulation phase, 5th overall in the finals" /></a>
 
-🥇 **1st in Tunisia** &nbsp;·&nbsp; 🥈 **2nd worldwide in the accumulation phase** &nbsp;·&nbsp; 🌍 **5th overall in the finals** &nbsp;·&nbsp; [Team organization ↗](https://github.com/Eurobot-2026-Aerobotix) &nbsp;·&nbsp; [Robot demo ↗](https://www.youtube.com/watch?v=EC6gGIbOj7o&list=PLNhKoU2ZKSAGotMFKrfqBCY1hgt4LfQE8)
+### Eurobot 2026 — ROS 2 robot stack
+
+<sup>AEROBOTIX INSAT · ROS 2 & EMBEDDED DEVELOPER</sup> &nbsp; [Team organization ↗](https://github.com/Eurobot-2026-Aerobotix) &nbsp;·&nbsp; [Robot demo ↗](https://www.youtube.com/watch?v=EC6gGIbOj7o&list=PLNhKoU2ZKSAGotMFKrfqBCY1hgt4LfQE8)
 
 An autonomous competition robot whose brain is a Raspberry Pi running **ROS 2 Jazzy**. It plans paths around live obstacles, runs match strategies, and drives an STM32, three ESP32 boards and the Wi-Fi PAMI robots through micro-ROS — all monitored and controlled from a browser over **rosbridge**.
 
@@ -203,11 +208,9 @@ An autonomous competition robot whose brain is a Raspberry Pi running **ROS 2 Ja
 
 **🧠 ROS 2 workspace** &nbsp;<sup>TOP CONTRIBUTOR</sup>
 
-- **Hybrid A\* planner** (main author): orientation-aware paths, footprint collision checks, smoothing, and a live obstacle database
+- **Hybrid A\* planner** (main author): orientation-aware paths, footprint collision checks, smoothing and a live obstacle database
 - **Strategy & task scheduling**: YAML match strategies, pick/put-down sequencing, retreats and return-home timing
 - `MultiThreadedExecutor` with reentrant callback groups, explicit QoS, tf2 and RViz
-
-`ROS 2 Jazzy` `rclpy` `tf2` `micro-ROS`
 
 [**ROS2-WS-EURO ↗**](https://github.com/Eurobot-2026-Aerobotix/ROS2-WS-EURO)
 
@@ -216,11 +219,9 @@ An autonomous competition robot whose brain is a Raspberry Pi running **ROS 2 Ja
 
 **🖥️ Match dashboard** &nbsp;<sup>CORE DEVELOPER</sup>
 
-- Live robot view over rosbridge: pose, planned path, obstacles; publishes goals and calls services
+- Live robot view over rosbridge: pose, planned path and obstacles; publishes goals and calls services
 - Strategy editor, start/stop, PAMI tests, micro-ROS agent restart and live logs
-- Served from the robot's Raspberry Pi as **systemd** services, used from any laptop on the team network
-
-`rosbridge` `roslib.js` `Flask` `systemd`
+- Served from the robot's Raspberry Pi as **systemd** services
 
 [**Eurobot_Dashboard ↗**](https://github.com/Eurobot-2026-Aerobotix/Eurobot_Dashboard)
 
@@ -279,30 +280,24 @@ flowchart LR
 <tr>
 <td width="50%" valign="top">
 
-### 🏎️ NXP Cup Autonomous Car
+### 🏎️ [NXP Cup Autonomous Car](https://github.com/aminebensaid66/NXP-CUP-FINALS)
 
-<sup>EMBEDDED & CONTROL DEVELOPER</sup>
+<sup>🥇 1ST IN TUNISIA · INTERNATIONAL FINALIST, NETHERLANDS 2025</sup>
 
-Real-time lane following on a Teensy 4: Pixy2 vision → steering error → PID correction, with encoder-based speed control and serial telemetry for tuning. Backed by an [ESP32 WebSocket test rig](https://github.com/aminebensaid66/WebSockets-ESP32) for driving the car without the camera pipeline.
+Real-time lane following on a Teensy 4: Pixy2 vision → steering error → PID correction, with encoder-based speed control and serial telemetry for tuning. Backed by an [ESP32 WebSocket test rig](https://github.com/aminebensaid66/WebSockets-ESP32).
 
 `Embedded C++` `PlatformIO` `PID` `Teensy 4` `Pixy2`
-
-🥇 **1st in Tunisia** &nbsp;·&nbsp; International finalist, Netherlands 2025
-
-[**Repository ↗**](https://github.com/aminebensaid66/NXP-CUP-FINALS)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🌊 Orange IoT Platform
 
-<sup>ORANGE DIGITAL CENTER · IoT SOFTWARE ENGINEER INTERN</sup>
+<sup>ORANGE DIGITAL CENTER · 4-MONTH INTERNSHIP</sup>
 
 Monitoring and regulation of microalgae pools: embedded acquisition, closed-loop actuation, AWS IoT telemetry, remote commands, and web plus touchscreen interfaces.
 
 `Embedded C` `Python` `Flask` `AWS IoT Core` `MQTT`
-
-<img src="https://img.shields.io/badge/4_month_internship-FF6B6B?style=flat-square&logo=orange&logoColor=white" alt="Four-month internship" />
 
 </td>
 </tr>
@@ -332,16 +327,16 @@ An interactive game for learning PID control: tune P, I and D live and watch a m
 </tr>
 </table>
 
-## Event platforms
+<br />
 
-Built for AeRobotiX INSAT and partner events, and used live by participants, juries and audiences.
+<img src="./assets/h-events.svg" width="100%" alt="04 — Event platforms" />
 
 | Platform | What it does |
 |---|---|
-| **Live Quiz** | Shared-screen quiz: players join with a PIN, timers and speed bonus, live leaderboard, atomic joins and answers, load-tested with k6 |
-| **Anniversary Challenge Platform** | 5-hour on-site competition for 12 teams: timed problem waves across software, mechanical, electronics and embedded tracks, judge rubrics, live scoreboard, runs entirely on the venue LAN |
-| **Hackathon Jury Platform** | Jury scoring with one-time codes, audience voting, penalties and a live big-screen scoreboard |
-| **AeRobotiX club website** | Competition stories, a filterable archive, and membership and partnership forms protected by row-level security |
+| 🎯 **Live Quiz** | Shared-screen quiz: players join with a PIN, timers and speed bonus, live leaderboard, atomic joins and answers, load-tested with k6 |
+| 🏁 **Anniversary Challenge Platform** | 5-hour on-site competition for 12 teams: timed problem waves across software, mechanical, electronics and embedded tracks, judge rubrics and a live scoreboard — runs entirely on the venue LAN |
+| ⚖️ **Hackathon Jury Platform** | Jury scoring with one-time codes, audience voting, penalties and a live big-screen scoreboard |
+| 🌐 **AeRobotiX club website** | Competition stories, a filterable archive, and membership and partnership forms protected by row-level security |
 
 <details>
 <summary><strong>More things I built</strong></summary>
@@ -359,7 +354,9 @@ Built for AeRobotiX INSAT and partner events, and used live by participants, jur
 
 </details>
 
-## Toolkit
+<br />
+
+<img src="./assets/h-toolkit.svg" width="100%" alt="05 — Toolkit" />
 
 <div align="center">
 
@@ -373,7 +370,7 @@ Built for AeRobotiX INSAT and partner events, and used live by participants, jur
 <tr>
 <td width="33%" valign="top">
 
-**Web platforms**
+**🌐 Web platforms**
 
 TypeScript · Next.js · React<br />
 NestJS · FastAPI · Flask<br />
@@ -382,7 +379,7 @@ WordPress · WooCommerce
 </td>
 <td width="33%" valign="top">
 
-**Robots & devices**
+**🤖 Robots & devices**
 
 ROS 2 · micro-ROS · rosbridge<br />
 ESP32 · STM32 · FreeRTOS<br />
@@ -391,7 +388,7 @@ Modbus · BLE · MQTT · CAN
 </td>
 <td width="33%" valign="top">
 
-**Shipping & running**
+**🚀 Shipping & running**
 
 PostgreSQL · Prisma · Redis<br />
 Docker · Nginx · Linux · systemd<br />
@@ -401,13 +398,13 @@ GitHub Actions · Playwright · Jest
 </tr>
 </table>
 
----
+<br />
 
 <div align="center">
 
-### Have a system to build?
+<img src="./assets/footer.svg" width="100%" alt="Have a system to build? Tell me what you need and what isn't working today." />
 
-A business platform, a robot, or a device that needs a dashboard — tell me what you need and what isn't working today.
+<br /><br />
 
 <a href="https://www.upwork.com/freelancers/~0135b1af0870598a4b"><img src="https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork" /></a>
 <a href="https://www.linkedin.com/in/amine-bensaid/"><img src="https://img.shields.io/badge/Message_me_on_LinkedIn-6D5DFB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message me on LinkedIn" /></a>
