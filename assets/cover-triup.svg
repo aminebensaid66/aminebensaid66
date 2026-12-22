@@ -46,6 +46,6 @@
 <circle cx="445" cy="150" r="7" fill="#A78BFA" fill-opacity="0.6"/>
 <circle cx="300" cy="135" r="38" fill="#22154A" stroke="#FF7A72" stroke-width="2.5" filter="url(#glow)"/>
 <path d="M291 121 L315 135 L291 149Z" fill="#FF7A72"/>
-<text x="300" y="197" text-anchor="middle" fill="#A9A4BC" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">training · matching · orders</text><rect x="18" y="16" width="122" height="26" rx="13" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.5"/><circle cx="31" cy="29" r="3.5" fill="#FBBF24"/><text x="40" y="33.5" fill="#FBBF24" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">LIVE · TEAM</text>
+<text x="300" y="197" text-anchor="middle" fill="#A9A4BC" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">training · matching · orders</text><rect x="18" y="16" width="173" height="26" rx="13" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.5"/><circle cx="31" cy="29" r="3.5" fill="#FBBF24"/><text x="40" y="33.5" fill="#FBBF24" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">FULL-STACK · LIVE</text>
 <rect x="0.5" y="0.5" width="599" height="249" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
 </svg>

@@ -82,15 +82,16 @@ An autonomous robot and the phone app that drives it and records its measurement
 
 ### TRI-UP — Training & Production Platform
 
-<sup>PROJECT CO-LEAD · FULL-STACK DEVELOPER</sup>
+<sup>FULL-STACK DEVELOPER · PROJECT CO-LEAD · LIVE</sup>
 
-E-learning, production matching and logistics for artisan associations, built in a small team.
+A full-stack platform for artisan associations — e-learning, production orders and skill-aware matching — built as a **Next.js + NestJS monorepo** in a small team.
 
-- Skill-aware **production matching** and concurrent order flows
-- Secure media delivery with **adaptive video streaming**
-- Four user roles, authentication, performance work and automated testing
+- **Four roles** (founder, association owner, trainer, trainee) with invitations, role enforcement and account lifecycle
+- **Video pipeline:** uploads to S3-compatible storage, FFmpeg processing, thumbnails, signed playback and **adaptive HLS streaming**
+- **Matching engine:** production orders matched to the associations whose trainees are qualified to make them
+- **Background jobs:** BullMQ workers and a durable outbox for web push, Redis caching, request tracing and load testing
 
-`Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis`
+`Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `BullMQ` `FFmpeg` `S3` `Playwright`
 
 </td>
 </tr>
@@ -274,18 +275,18 @@ flowchart LR
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🏎️ [NXP Cup Autonomous Car](https://github.com/aminebensaid66/NXP-CUP-FINALS)
 
 <sup>🥇 1ST IN TUNISIA · INTERNATIONAL FINALIST, NETHERLANDS 2025</sup>
 
-Real-time lane following on a Teensy 4: Pixy2 vision → steering error → PID correction, with encoder-based speed control and serial telemetry for tuning. Backed by an [ESP32 WebSocket test rig](https://github.com/aminebensaid66/WebSockets-ESP32).
+Real-time lane following on a Teensy 4: Pixy2 vision → steering error → PID correction, with encoder-based speed control and serial telemetry for tuning.
 
 `Embedded C++` `PlatformIO` `PID` `Teensy 4` `Pixy2`
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🌊 Orange IoT Platform
 
@@ -296,9 +297,7 @@ Monitoring and regulation of microalgae pools: embedded acquisition, closed-loop
 `Embedded C` `Python` `Flask` `AWS IoT Core` `MQTT`
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🛰️ LivingMap — IEEE TSYP
 
@@ -307,17 +306,6 @@ Monitoring and regulation of microalgae pools: embedded acquisition, closed-loop
 Distributed spatial memory for rescue robots working without GPS or radio: an exploring robot leaves integrity-protected memories in beacons, so a second robot can inherit what was found — victims, gas hazards, blocked paths — even if the first one is lost.
 
 `ROS 2` `SLAM` `LiDAR` `Python`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎛️ PID Lab
-
-<sup>TEACHING TOOL · BROWSER GAME</sup>
-
-An interactive game for learning PID control: tune P, I and D live and watch a maze robot, its curves and the glass of water on top react — with a coach that explains what is going wrong.
-
-`JavaScript` `Canvas` `Control theory`
 
 </td>
 </tr>
