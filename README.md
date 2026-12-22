@@ -9,13 +9,9 @@ and the software that makes robots and connected devices work — from firmware 
 
 <sub>Based in Tunis · Embedded systems engineering student at INSAT · Available for freelance projects</sub>
 
-<br /><br />
-
 <a href="https://www.upwork.com/freelancers/~0135b1af0870598a4b"><img src="https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork" /></a>
 <a href="https://www.linkedin.com/in/amine-bensaid/"><img src="https://img.shields.io/badge/LinkedIn-6D5DFB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mohamedamine.bensaid@insat.ucar.tn"><img src="https://img.shields.io/badge/Email-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-<br /><br />
 
 <img src="./assets/stats.svg" width="100%" alt="9k+ PyPI downloads for ROS 2 Inspector · 1st NXP Cup Tunisia · 5th in the Eurobot 2026 finals · 250+ automated tests on a live client platform" />
 
