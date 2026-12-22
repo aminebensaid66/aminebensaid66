@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Room booking calendar with a refused double booking and a PDF receipt">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#17122B"/><stop offset="0.55" stop-color="#22154A"/><stop offset="1" stop-color="#0F2A36"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#FF7A72"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#2DD4BF"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<rect width="600" height="250" rx="18" fill="url(#bg)"/>
+<rect width="600" height="250" rx="18" fill="url(#grid)"/>
+<text x="221.0" y="54" text-anchor="middle" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">MON</text>
+<text x="275.0" y="54" text-anchor="middle" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">TUE</text>
+<text x="329.0" y="54" text-anchor="middle" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">WED</text>
+<text x="383.0" y="54" text-anchor="middle" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">THU</text>
+<text x="437.0" y="54" text-anchor="middle" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">FRI</text>
+<text x="491.0" y="54" text-anchor="middle" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">SAT</text>
+<text x="545.0" y="54" text-anchor="middle" fill="#A9A4BC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">SUN</text>
+<text x="184" y="81" text-anchor="end" fill="#A9A4BC" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10">09:00</text>
+<rect x="196" y="62" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="250" y="62" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="304" y="62" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="358" y="62" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="412" y="62" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="466" y="62" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="520" y="62" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<text x="184" y="111" text-anchor="end" fill="#A9A4BC" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10">11:00</text>
+<rect x="196" y="92" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="250" y="92" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="304" y="92" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="358" y="92" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="412" y="92" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="466" y="92" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="520" y="92" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<text x="184" y="141" text-anchor="end" fill="#A9A4BC" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10">13:00</text>
+<rect x="196" y="122" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="250" y="122" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="304" y="122" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="358" y="122" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="412" y="122" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="466" y="122" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="520" y="122" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<text x="184" y="171" text-anchor="end" fill="#A9A4BC" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10">15:00</text>
+<rect x="196" y="152" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="250" y="152" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="304" y="152" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="358" y="152" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="412" y="152" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="466" y="152" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="520" y="152" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<text x="184" y="201" text-anchor="end" fill="#A9A4BC" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10">17:00</text>
+<rect x="196" y="182" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="250" y="182" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="304" y="182" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="358" y="182" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="412" y="182" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="466" y="182" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="520" y="182" width="50" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.035"/>
+<rect x="196" y="62" width="50" height="26" rx="5" fill="#2DD4BF" fill-opacity="0.75"/>
+<rect x="196" y="92" width="50" height="26" rx="5" fill="#2DD4BF" fill-opacity="0.75"/>
+<rect x="250" y="122" width="50" height="26" rx="5" fill="#A78BFA" fill-opacity="0.75"/>
+<rect x="304" y="62" width="50" height="26" rx="5" fill="#FF7A72" fill-opacity="0.75"/>
+<rect x="358" y="92" width="50" height="26" rx="5" fill="#2DD4BF" fill-opacity="0.75"/>
+<rect x="358" y="152" width="50" height="26" rx="5" fill="#A78BFA" fill-opacity="0.75"/>
+<rect x="412" y="122" width="50" height="26" rx="5" fill="#FF7A72" fill-opacity="0.75"/>
+<rect x="466" y="62" width="50" height="26" rx="5" fill="#A78BFA" fill-opacity="0.75"/>
+<rect x="250" y="182" width="50" height="26" rx="5" fill="#2DD4BF" fill-opacity="0.75"/>
+<rect x="520" y="92" width="50" height="26" rx="5" fill="#FBBF24" fill-opacity="0.75"/>
+<rect x="310" y="68" width="50" height="26" rx="5" fill="none" stroke="#FF7A72" stroke-width="2" stroke-dasharray="4 3"><animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite"/></rect>
+<g transform="translate(366 14)"><rect width="150" height="24" rx="12" fill="#2A0F18" stroke="#FF7A72" stroke-opacity="0.7"/><text x="75" y="16" text-anchor="middle" fill="#FF7A72" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700">✕ double booking refused</text></g>
+<g transform="translate(22 96)">
+<path d="M0 0H96V112L88 106L80 112L72 106L64 112L56 106L48 112L40 106L32 112L24 106L16 112L8 106L0 112Z" fill="#F5F3FF" fill-opacity="0.92"/>
+<text x="10" y="20" fill="#22154A" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="800">RECEIPT</text>
+<rect x="10" y="30" width="60" height="4" rx="2" fill="#22154A" fill-opacity="0.35"/>
+<rect x="10" y="42" width="74" height="4" rx="2" fill="#22154A" fill-opacity="0.2"/>
+<rect x="10" y="52" width="50" height="4" rx="2" fill="#22154A" fill-opacity="0.2"/>
+<rect x="10" y="74" width="40" height="5" rx="2" fill="#22154A" fill-opacity="0.5"/>
+<text x="84" y="80" text-anchor="end" fill="#0F766E" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">PAID</text>
+</g><rect x="18" y="16" width="139" height="26" rx="13" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.5"/><circle cx="31" cy="29" r="3.5" fill="#2DD4BF"/><text x="40" y="33.5" fill="#2DD4BF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">CLIENT · LIVE</text>
+<rect x="0.5" y="0.5" width="599" height="249" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>
